@@ -1,0 +1,5 @@
+[
+  { "id": "lluvia", "nombre": "Lluvia", "tiempo_pct": 20, "costo_extra": 5 },
+  { "id": "hora_pico", "nombre": "Hora Pico", "tiempo_pct": 30, "costo_extra": 0 },
+  { "id": "paro", "nombre": "Paro de Transporte", "tiempo_pct": 50, "costo_extra": 10 }
+]
